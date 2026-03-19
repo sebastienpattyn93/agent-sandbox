@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "devworkflow": {
+      "type": "http",
+      "url": "http://mcp-server:8000/mcp",
+      "headers": {
+        "Authorization": "Bearer 01d005d33b2532f86345b0fd8b7d0721c5f5131a247dd80f36eccc70a4875bd5"
+      }
+    }
+  }
+}
