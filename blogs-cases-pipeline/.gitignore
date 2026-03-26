@@ -1,0 +1,4 @@
+node_modules/
+dist/
+.env
+.clickup-poll-state.json
